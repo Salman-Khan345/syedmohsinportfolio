@@ -35,5 +35,5 @@ jobs:
       - name: Deploy to Azure App Service
         uses: azure/webapps-deploy@v3
         with:
-          app-name: muhammadsalmanportfolio
+          app-name:  WebApp
           package: .
