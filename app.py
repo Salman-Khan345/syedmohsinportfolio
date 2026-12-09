@@ -1,4 +1,4 @@
-from flask import Flask, render_template
+git add templates/index.htmlfrom flask import Flask, render_template
 
 app = Flask(__name__)
 
